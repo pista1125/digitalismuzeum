@@ -1,0 +1,35 @@
+{
+  "nev": "Sakálfejű kanópuszedény",
+  "terem": "tulvilag",
+  "allapot": "keszul",
+  "csoport": "2. csoport",
+  "bevezeto": "A múmiakészítők ilyen edényben őrizték a halott gyomrát. A sakálfejű Duamutef vigyázott rá.",
+  "kor": "Ókori Egyiptom",
+  "hely": "Kutatjuk",
+  "anyag": "Mészkő",
+  "modell": "modell.glb",
+  "kamera": "28deg 80deg auto",
+  "meretek": {
+    "magassagM": 0.293,
+    "szelessegM": 0.121,
+    "meretarany": 2,
+    "alak": "edeny",
+    "megjegyzes": "A méretek a Brooklyn Museum egyik sakálfejű edényének adatai. A múzeum két helyen kétféle magasságot ad meg (29,3 és 30,5 cm). A csoport feladata kideríteni, miért."
+  },
+  "szoveg": [],
+  "biztos": [],
+  "feltetelezes": [],
+  "ainaplo": [],
+  "keszites": [],
+  "reflexio": [],
+  "forrasok": [
+    {
+      "cim": "Brooklyn Museum: Canopic Jar and Lid (Depicting a Jackal)",
+      "url": "https://www.brooklynmuseum.org/opencollection/objects/4107"
+    },
+    {
+      "cim": "The Metropolitan Museum of Art: Canopic Jar Representing the Deity Duamutef",
+      "url": "https://www.metmuseum.org/art/collection/search/550774"
+    }
+  ]
+}

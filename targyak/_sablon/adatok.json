@@ -1,0 +1,57 @@
+{
+  "nev": "A tárgy neve",
+  "terem": "epitok",
+  "allapot": "keszul",
+  "csoport": "1. csoport",
+  "bevezeto": "Egy-két mondat, amitől a látogató kíváncsi lesz.",
+  "kor": "",
+  "hely": "",
+  "anyag": "",
+  "modell": "",
+  "kamera": "35deg 74deg auto",
+  "meretek": {
+    "magassagM": 1,
+    "szelessegM": 1,
+    "meretarany": 10,
+    "alak": "doboz",
+    "megjegyzes": "Honnan származnak a méretek?"
+  },
+  "szoveg": [
+    {
+      "cim": "Mire használták?",
+      "bekezdesek": [
+        "Első bekezdés.",
+        "Második bekezdés."
+      ]
+    }
+  ],
+  "biztos": [
+    "Amit két forrás is megerősít."
+  ],
+  "feltetelezes": [
+    "Amit csak sejtünk."
+  ],
+  "ainaplo": [
+    {
+      "allitas": "Mit állított az AI?",
+      "ellenorzes": "Melyik két forrásban néztük meg?",
+      "dontes": "Igaz, részben igaz vagy hamis? Mit írtunk az oldalra?"
+    }
+  ],
+  "keszites": [
+    {
+      "cim": "Tervrajz",
+      "leiras": "Mi történt ebben a lépésben?",
+      "kep": ""
+    }
+  ],
+  "reflexio": [
+    "Mit tanultunk?"
+  ],
+  "forrasok": [
+    {
+      "cim": "A forrás címe",
+      "url": "https://"
+    }
+  ]
+}

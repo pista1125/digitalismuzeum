@@ -1,0 +1,20 @@
+{
+  "nev": "Tíz név, tíz kártus",
+  "terem": "elocsarnok",
+  "allapot": "keszul",
+  "csoport": "Mindhárom csoport",
+  "bevezeto": "A fáraók nevét ovális keretbe, kártusba írták. Minden résztvevő megtervezi a saját medálját hieroglifákkal.",
+  "kor": "Saját tervezés, 2027",
+  "hely": "",
+  "anyag": "3D-nyomtatott műanyag",
+  "modell": "modell.glb",
+  "kamera": "20deg 82deg auto",
+  "meretek": {},
+  "szoveg": [],
+  "biztos": [],
+  "feltetelezes": [],
+  "ainaplo": [],
+  "keszites": [],
+  "reflexio": [],
+  "forrasok": []
+}

@@ -1,0 +1,35 @@
+{
+  "nev": "A luxori obeliszk",
+  "terem": "feliratok",
+  "allapot": "keszul",
+  "csoport": "3. csoport",
+  "bevezeto": "II. Ramszesz állíttatta a luxori templom elé. 1836 óta Párizs egyik terén áll.",
+  "kor": "Kr. e. 13. század",
+  "hely": "Luxor, ma Párizs",
+  "anyag": "Vörös gránit Asszuánból",
+  "modell": "modell.glb",
+  "kamera": "30deg 82deg auto",
+  "meretek": {
+    "magassagM": 22.84,
+    "szelessegM": 2.4,
+    "meretarany": 150,
+    "alak": "obeliszk",
+    "megjegyzes": "A magasságot több forrás megerősíti (kb. 23 m). A 2,4 méteres szélesség csak a mi becslésünk: a csoportnak kell megkeresnie a pontos adatot."
+  },
+  "szoveg": [],
+  "biztos": [],
+  "feltetelezes": [],
+  "ainaplo": [],
+  "keszites": [],
+  "reflexio": [],
+  "forrasok": [
+    {
+      "cim": "PBS NOVA: az obeliszk felállítása Párizsban",
+      "url": "https://www.pbs.org/wgbh/nova/egypt/raising/paris.html"
+    },
+    {
+      "cim": "Wikipedia: Luxor Obelisks (kiindulópontnak)",
+      "url": "https://en.wikipedia.org/wiki/Luxor_Obelisks"
+    }
+  ]
+}

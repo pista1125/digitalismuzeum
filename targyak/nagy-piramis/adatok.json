@@ -1,0 +1,99 @@
+{
+  "nev": "A gízai nagy piramis",
+  "terem": "epitok",
+  "allapot": "minta",
+  "csoport": "Minta",
+  "bevezeto": "Hufu fáraó sírja 146,6 méter magasra nyúlt. A mi modellünk elfér egy íróasztalon.",
+  "kor": "Kr. e. 26. század",
+  "hely": "Gíza, Egyiptom",
+  "anyag": "Mészkő és gránit",
+  "modell": "modell.glb",
+  "kamera": "32deg 74deg 95%",
+  "meretek": {
+    "magassagM": 146.6,
+    "szelessegM": 230.3,
+    "meretarany": 1500,
+    "alak": "gula",
+    "megjegyzes": "Az eredeti magassággal számolunk. Ma a piramis kb. 138,5 méter magas, mert a csúcsa és a burkolata nagyrészt hiányzik."
+  },
+  "szoveg": [
+    {
+      "cim": "Kié volt?",
+      "bekezdesek": [
+        "A piramis Hufu fáraó sírjának épült. A görögök Kheopsznak nevezték, ezért Kheopsz-piramisként is ismerjük."
+      ]
+    },
+    {
+      "cim": "Hogyan nézett ki újonnan?",
+      "bekezdesek": [
+        "Ma lépcsősnek látjuk, de eredetileg sima, fehér mészkő borította. A burkolat köveit Turából, hajóval hozták a Níluson. A modellünk tetején világos színnel jelöltük, milyen lehetett ez a sima felület.",
+        "A becslések szerint körülbelül 2,3 millió kőtömbből áll."
+      ]
+    },
+    {
+      "cim": "Kik építették?",
+      "bekezdesek": [
+        "Sokáig azt hitték, hogy rabszolgák. A régészek azonban a Szfinxtől délre megtalálták az építők városát: pékségeket, műhelyeket, raktárakat és lakóházakat. Mark Lehner régész szerint az itt élők nem rabszolgák voltak."
+      ]
+    }
+  ],
+  "biztos": [
+    "Hufu fáraó idején épült, Gízában.",
+    "Eredetileg kb. 146,6 méter magas volt, az alapja kb. 230,3 méter oldalú négyzet.",
+    "Külső burkolata fehér turai mészkő volt."
+  ],
+  "feltetelezes": [
+    "Pontosan hogyan emelték a helyükre a köveket. Több elmélet is van.",
+    "Hányan dolgoztak rajta egyszerre. Hérodotosz százezer embert írt, a mai kutatók inkább 20–30 ezerről beszélnek."
+  ],
+  "ainaplo": [
+    {
+      "allitas": "„A piramisokat rabszolgák építették.”",
+      "ellenorzes": "A PBS NOVA és a Harvard Magazine cikke is Mark Lehner ásatásairól ír: megtalálták az építők városát.",
+      "dontes": "Nem fogadjuk el. Átírtuk, és megírtuk, miből tudjuk."
+    },
+    {
+      "allitas": "„A nagy piramis 138 méter magas.”",
+      "ellenorzes": "Két forrás szerint eredetileg 146,6 méter volt, ma kb. 138,5 méter.",
+      "dontes": "Részben igaz. Mindig odaírjuk, hogy az eredeti vagy a mai magasságról beszélünk."
+    }
+  ],
+  "keszites": [
+    {
+      "cim": "Tervrajz",
+      "leiras": "230,3 m = 23 030 cm. Ezt osztjuk 1500-zal: az alap 15,4 cm. Ugyanígy a magasság 9,8 cm.",
+      "kep": ""
+    },
+    {
+      "cim": "Modellezés",
+      "leiras": "Egyre kisebb négyzetes lapokat tettünk egymásra, a tetejére pedig sima gúlát.",
+      "kep": ""
+    },
+    {
+      "cim": "Nyomtatás",
+      "leiras": "Ide kerül majd a nyomtatás fotója és a beállítások.",
+      "kep": ""
+    }
+  ],
+  "reflexio": [
+    "Ide írják a csoport tagjai, mit tanultak, és mit csinálnának másképp."
+  ],
+  "forrasok": [
+    {
+      "cim": "PBS NOVA: Who Built the Pyramids?",
+      "url": "https://www.pbs.org/wgbh/nova/article/who-built-the-pyramids/"
+    },
+    {
+      "cim": "Harvard Magazine: Who Built the Pyramids? (2003)",
+      "url": "https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html"
+    },
+    {
+      "cim": "Smarthistory: Pyramid of Khufu",
+      "url": "https://smarthistory.org/pyramid-of-khufu"
+    },
+    {
+      "cim": "Wikipedia: Great Pyramid of Giza (kiindulópontnak, a méretekhez)",
+      "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+    }
+  ]
+}
